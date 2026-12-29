@@ -381,3 +381,817 @@ Vita quotidiana: la sveglia rimandata tre volte
 Vita quotidiana: una chiacchierata dal balcone
 Vita quotidiana: la spesa del sabato mattina
 Vita quotidiana: il bucato steso al sole
+Cucina: il tiramisù fatto in casa
+Cucina: la pasta alla carbonara
+Cucina: un piatto di orecchiette alle cime di rapa
+Cucina: il profumo del basilico fresco
+Cucina: una fetta di panettone a Natale
+Cucina: la colomba pasquale con le mandorle
+Cucina: il ragù della domenica mattina
+Cucina: i tortellini in brodo caldo
+Cucina: la focaccia genovese con l'olio
+Cucina: gli arancini siciliani appena fritti
+Cucina: la mozzarella di bufala fresca
+Cucina: un tagliere di formaggi stagionati
+Cucina: il pane casereccio con la crosta croccante
+Cucina: la bruschetta con i pomodorini
+Cucina: una ciotola di fragole fresche
+Cucina: la crema pasticcera alla vaniglia
+Cucina: il cioccolato fondente fuso
+Cucina: una tazza di tè caldo con i biscotti
+Cucina: i ravioli ripieni di ricotta e spinaci
+Cucina: la polenta fumante con i funghi
+Cucina: la ribollita toscana con il cavolo nero
+Cucina: le trofie al pesto genovese
+Cucina: la pasta alla norma con la ricotta salata
+Cucina: un bicchiere di vino rosso corposo
+Cucina: la caponata di melanzane in agrodolce
+Cucina: i biscotti al burro appena sfornati
+Cucina: la pasta e fagioli con la cotenna
+Cucina: una crostata con marmellata di ciliegie
+Cucina: il risotto allo zafferano
+Cucina: i paccheri al ragù napoletano
+Cucina: la panzanella estiva con il pane raffermo
+Cucina: la cotoletta alla milanese impanata
+Cucina: il brodo vegetale con le verdure fresche
+Cucina: i fileja calabresi con la 'nduja
+Cucina: la pastiera napoletana con il grano cotto
+Cucina: i taralli pugliesi al finocchietto
+Cucina: le sarde a beccafico al forno
+Cucina: la cacio e pepe cremosa
+Cucina: una fetta di strudel di mele caldo
+Cucina: il baccalà mantecato alla veneziana
+Cucina: le castagne arrostite sul fuoco
+Cucina: i pizzoccheri della Valtellina filanti
+Cucina: la crema catalana caramellata in superficie
+Cucina: una teglia di patate al forno con il rosmarino
+Cucina: il pesce spada alla griglia con il limone
+Cucina: i bignè ripieni di crema chantilly
+Ingegneria: il collaudo della galleria del vento
+Ingegneria: la manutenzione della rete elettrica
+Ingegneria: un motore elettrico silenzioso
+Ingegneria: il sensore di prossimità
+Ingegneria: la scheda madre del computer
+Ingegneria: un braccio meccanico automatizzato
+Ingegneria: il sistema frenante ad alta precisione
+Ingegneria: la centrale idroelettrica nella valle
+Ingegneria: il trasformatore ad alta tensione
+Ingegneria: una rete neurale artificiale
+Ingegneria: il pannello di controllo digitale
+Ingegneria: la resistenza dei materiali
+Ingegneria: un drone per le riprese aeree
+Ingegneria: il sistema di raffreddamento a liquido
+Ingegneria: la valvola di sicurezza della caldaia
+Ingegneria: un ponte ad arco in pietra
+Ingegneria: il rilevatore di fumo nel soffitto
+Ingegneria: la trasmissione a cinghia dentata
+Ingegneria: un impianto di depurazione delle acque
+Ingegneria: il microprocessore di ultima generazione
+Ingegneria: la saldatura laser di precisione
+Ingegneria: un sistema di navigazione satellitare
+Ingegneria: il generatore di corrente di emergenza
+Ingegneria: la progettazione assistita al computer
+Ingegneria: un ascensore ad alta velocità
+Ingegneria: il bilanciamento delle ruote
+Ingegneria: la turbina a vapore della nave
+Ingegneria: un cuscinetto a sfera in acciaio
+Ingegneria: il cavo sottomarino per le comunicazioni
+Ingegneria: la cabina di pilotaggio dell'aereo
+Ingegneria: un impianto geotermico sostenibile
+Ingegneria: il giunto cardanico della trasmissione
+Ingegneria: la barriera antirumore sull'autostrada
+Ingegneria: un pannello fonoassorbente
+Ingegneria: la calibrazione dello strumento di misura
+Ingegneria: il radar meteorologico sulla torre
+Ingegneria: la sospensione idraulica dell'automobile
+Ingegneria: un circuito integrato al silicio
+Ingegneria: il calcolo della portata del fiume
+Ingegneria: la valvola termostatica del radiatore
+Ingegneria: un impianto fotovoltaico sul capannone
+Ingegneria: il pistone dentro il cilindro
+Ingegneria: la cabina elettrica di trasformazione
+Ingegneria: un tunnel scavato con la talpa meccanica
+Ingegneria: il sistema antisismico dell'edificio
+Ingegneria: la fibra di carbonio leggera e resistente
+Ingegneria: il collaudo statico del viadotto
+Ingegneria: un sensore ottico di movimento
+Ingegneria: la centrale termoelettrica a ciclo combinato
+Ingegneria: il regolatore automatico di tensione
+Narrativa: un indizio nascosto tra le righe
+Narrativa: il villaggio avvolto nella nebbia
+Narrativa: una mappa antica trovata in un libro
+Narrativa: il passaggio segreto dietro la libreria
+Narrativa: un messaggio in bottiglia sulla spiaggia
+Narrativa: il ritorno dell'eroe dopo anni di esilio
+Narrativa: una promessa fatta sotto le stelle
+Narrativa: il testamento letto davanti ai parenti
+Narrativa: un castello arroccato sulla scogliera
+Narrativa: la spada conficcata nella roccia
+Narrativa: un viaggio attraverso terre sconosciute
+Narrativa: il sospettato ha un passato misterioso
+Narrativa: una lettera scritta con l'inchiostro simpatico
+Narrativa: il faro solitario in mezzo alla tempesta
+Narrativa: un patto segreto tra due rivali
+Narrativa: la chiave d'oro per aprire lo scrigno
+Narrativa: un racconto intorno al fuoco
+Narrativa: il ladro gentiluomo lascia un biglietto
+Narrativa: una nave fantasma all'orizzonte
+Narrativa: il giardino segreto dietro il muro
+Narrativa: un enigma da risolvere prima dell'alba
+Narrativa: la cronaca di un evento straordinario
+Narrativa: un personaggio secondario ruba la scena
+Narrativa: il diario di bordo del capitano
+Narrativa: una città sommersa negli abissi
+Narrativa: il guardiano del tempo e delle clessidre
+Narrativa: un incontro casuale cambia tutto
+Narrativa: la leggenda del tesoro maledetto
+Narrativa: un monologo intenso prima della battaglia
+Narrativa: il riflesso nello specchio antico
+Narrativa: una maschera nasconde la vera identità
+Narrativa: il treno della notte per una meta ignota
+Narrativa: un libro senza ultima pagina
+Narrativa: la torre più alta del regno
+Narrativa: un alleato inaspettato nel momento del bisogno
+Scienza: la legge di conservazione dell'energia
+Scienza: il ciclo dell'acqua in natura
+Scienza: la rifrazione della luce nel prisma
+Scienza: i globuli rossi nel sangue
+Scienza: la struttura a doppia elica del DNA
+Scienza: il movimento delle placche tettoniche
+Scienza: la pressione atmosferica al livello del mare
+Scienza: il suono viaggia più veloce nell'acqua
+Scienza: i crateri sulla superficie della Luna
+Scienza: la fusione nucleare nel cuore delle stelle
+Scienza: il microscopio elettronico ad alta definizione
+Scienza: la tavola periodica di Mendeleev
+Scienza: il sistema immunitario difende l'organismo
+Scienza: la forza centrifuga in curva
+Scienza: i fossili conservati nelle rocce
+Scienza: la teoria della relatività ristretta
+Scienza: il punto di ebollizione dell'acqua
+Scienza: gli atomi e le molecole
+Scienza: la Via Lattea nel cielo estivo
+Scienza: il magnetismo dei poli opposti
+Scienza: la clorofilla rende verdi le foglie
+Scienza: il principio di Archimede
+Scienza: la velocità del suono nell'aria
+Scienza: i satelliti naturali di Giove
+Scienza: la cellula vegetale al microscopio
+Scienza: l'evaporazione dell'acqua al sole
+Scienza: il sistema nervoso centrale
+Scienza: la scoperta della penicillina
+Scienza: i raggi ultravioletti del sole
+Scienza: la massa e il peso dei corpi
+Scienza: il ghiaccio galleggia sull'acqua
+Scienza: le maree causate dalla Luna
+Scienza: il laboratorio di chimica organica
+Scienza: la trasmutazione degli elementi
+Scienza: l'orbita ellittica dei pianeti
+Geografia: il delta del fiume Po
+Geografia: le isole Eolie al largo della Sicilia
+Geografia: il passo dello Stelvio tra le montagne
+Geografia: la pianura Padana avvolta nella nebbia
+Geografia: il golfo di Napoli con il Vesuvio
+Geografia: le scogliere bianche di Dover
+Geografia: il deserto del Sahara in Africa
+Geografia: la foresta amazzonica in Brasile
+Geografia: le cascate del Niagara al confine
+Geografia: il mar Rosso ricco di coralli
+Geografia: l'isola di Sardegna nel Mediterraneo
+Geografia: le Dolomiti al tramonto
+Geografia: il lago di Garda circondato dai paesi
+Geografia: lo stretto di Messina tra Calabria e Sicilia
+Geografia: il fiume Tevere attraversa Roma
+Geografia: le colline del Chianti in Toscana
+Geografia: il monte Bianco sul confine francese
+Geografia: la costa amalfitana a picco sul mare
+Geografia: il canale di Suez tra due mari
+Geografia: le isole Tremiti nel mare Adriatico
+Geografia: il parco nazionale del Pollino
+Geografia: la valle dei Templi ad Agrigento
+Geografia: il fiume Arno sotto Ponte Vecchio
+Geografia: le gole dell'Alcantara in Sicilia
+Geografia: il lago Trasimeno in Umbria
+Geografia: le coste frastagliate della Norvegia
+Geografia: il deserto di Atacama in Cile
+Geografia: l'arcipelago della Maddalena
+Geografia: il promontorio del Gargano in Puglia
+Geografia: le montagne rocciose del Nord America
+Geografia: il fiume Danubio attraverso l'Europa
+Geografia: le spiagge bianche della Costa Smeralda
+Geografia: il lago di Como con le sue ville
+Geografia: l'altopiano delle Murge in Puglia
+Geografia: il capo di Leuca dove si incontrano due mari
+Sport: il gol in rovesciata sotto l'incrocio
+Sport: la rimonta negli ultimi secondi di gara
+Sport: il giro veloce nelle qualifiche
+Sport: la parata decisiva ai rigori
+Sport: il salto triplo sulla pedana
+Sport: la discesa libera sugli sci
+Sport: il tiro libero a fil di sirena
+Sport: la staffetta quattro per cento
+Sport: il break decisivo al quinto set
+Sport: la maglia rosa del Giro d'Italia
+Sport: il tuffo sincronizzato dal trampolino
+Sport: la finale dei cento metri piani
+Sport: il muro vincente a pallavolo
+Sport: la meta trasformata al rugby
+Sport: il sorpasso all'ultima curva
+Sport: il record battuto al fotofinish
+Sport: la regata velica con il vento in poppa
+Sport: il lancio del giavellotto nello stadio
+Sport: la partita giocata a porte chiuse
+Sport: il cartellino rosso per fallo da ultimo uomo
+Sport: la marcia per le vie del centro
+Sport: il doppio fallo sulla palla break
+Sport: la vittoria in trasferta al novantesimo
+Sport: il podio tutto italiano alla gara
+Sport: la traversa colpita su punizione
+Sport: il cambio gomme ai box in due secondi
+Sport: la scalata del Mortirolo in bicicletta
+Sport: il terzo tempo a fine partita
+Sport: la gara di nuoto stile libero
+Sport: il colpo di tacco in area di rigore
+Sport: la finale di Coppa del Mondo
+Sport: il tie break al settimo gioco
+Sport: la corsa ad ostacoli in pista
+Sport: il pallonetto morbido sul portiere
+Sport: la staffetta mista in piscina
+Sport: il tiro da tre punti allo scadere
+Sport: la partenza dai blocchi nello sprint
+Sport: il palleggio preciso del regista
+Sport: la medaglia d'argento al collo
+Sport: il giro d'onore davanti alla tribuna
+Sport: la schiacciata a due mani nel canestro
+Sport: il superamento dell'asticella nel salto in alto
+Sport: il cronometro fermato al centesimo di secondo
+Sport: la difesa a zona sul campo da basket
+Sport: il passante lungolinea nel tennis
+Sport: la gara di canottaggio sul lago
+Sport: il calcio d'angolo battuto sul primo palo
+Sport: il traguardo tagliato a braccia alzate
+Sport: la partita amichevole prima del torneo
+Sport: il riscaldamento a bordo campo
+Musica: un arpeggio dolce sulla chitarra acustica
+Musica: il tempo dispari della batteria
+Musica: la voce del tenore sul palco
+Musica: un vinile che gracchia sul giradischi
+Musica: l'orchestra accorda gli strumenti
+Musica: un ritornello orecchiabile alla radio
+Musica: la sinfonia numero nove di Beethoven
+Musica: un concerto acustico a lume di candela
+Musica: il basso elettrico scandisce il ritmo
+Musica: una ballata malinconica al pianoforte
+Musica: il coro a cappella nella chiesa
+Musica: l'assolo di tromba nel locale jazz
+Musica: una canzone d'amore anni ottanta
+Musica: il testo scritto sul retro di un foglio
+Musica: la fisarmonica suona alla festa di paese
+Musica: un festival musicale all'aperto
+Musica: il silenzio prima dell'ultima nota
+Musica: la chitarra distorta del rock
+Musica: un valzer viennese nel salone
+Musica: il cantautore con la chitarra a tracolla
+Musica: le prove generali prima della prima
+Musica: un pezzo strumentale senza parole
+Musica: il pubblico canta a squarciagola
+Musica: la puntina del giradischi sul solco
+Musica: un duetto tra pianoforte e violoncello
+Musica: il ritmo incalzante delle percussioni
+Musica: una melodia che ricorda l'estate
+Musica: il teatro dell'opera tutto esaurito
+Musica: un bis richiesto a gran voce
+Musica: la canzone della colonna sonora
+Musica: il metronomo segna il tempo preciso
+Musica: un concerto sinfonico in piazza
+Musica: le note alte del soprano
+Musica: il giro di basso funk
+Musica: una serenata improvvisata sotto casa
+Proverbi: non rimandare a domani quello che puoi fare oggi
+Proverbi: il buongiorno si vede dal mattino
+Proverbi: tra i due litiganti il terzo gode
+Proverbi: chi ha tempo non aspetti tempo
+Proverbi: ogni lasciata è persa
+Proverbi: il troppo stroppia
+Proverbi: acqua cheta rovina i ponti
+Proverbi: chi cerca trova
+Proverbi: tutto è bene quel che finisce bene
+Proverbi: l'erba del vicino è sempre più verde
+Proverbi: chi ben comincia è a metà dell'opera
+Proverbi: non dire gatto se non l'hai nel sacco
+Proverbi: gallina vecchia fa buon brodo
+Proverbi: a buon intenditor poche parole
+Proverbi: il riso abbonda sulla bocca degli stolti
+Proverbi: chi non risica non rosica
+Proverbi: l'occhio del padrone ingrassa il cavallo
+Proverbi: ogni scarrafone è bello a mamma soja
+Proverbi: tanto va la gatta al lardo che ci lascia lo zampino
+Proverbi: chi semina vento raccoglie tempesta
+Proverbi: il pesce puzza dalla testa
+Proverbi: meglio un uovo oggi che una gallina domani
+Proverbi: non c'è rosa senza spine
+Proverbi: chi tace acconsente
+Proverbi: la notte porta consiglio
+Proverbi: fatto trenta facciamo trentuno
+Proverbi: il fine giustifica i mezzi
+Proverbi: uomo avvisato mezzo salvato
+Proverbi: batti il ferro finché è caldo
+Proverbi: chi disprezza compra
+Proverbi: morto un papa se ne fa un altro
+Proverbi: il lupo cambia il pelo ma non il vizio
+Proverbi: chi va con lo zoppo impara a zoppicare
+Proverbi: la speranza è l'ultima a morire
+Proverbi: patti chiari amicizia lunga
+Animali: il camaleonte cambia colore sulla foglia
+Animali: le api raccolgono il nettare dai fiori
+Animali: il falco pellegrino in picchiata
+Animali: una volpe attraversa il sentiero nel bosco
+Animali: i fenicotteri rosa nella laguna
+Animali: il riccio si appallottola per difendersi
+Animali: le lucciole illuminano il prato di notte
+Animali: il picchio batte sul tronco dell'albero
+Animali: una coppia di cigni nuota nel lago
+Animali: il gabbiano plana sopra le onde del mare
+Animali: i cavalli selvaggi corrono nella prateria
+Animali: il castoro costruisce la diga nel ruscello
+Animali: una farfalla monarca durante la migrazione
+Animali: il cervo maestoso nella radura
+Animali: le balene cantano negli abissi oceanici
+Animali: il ghepardo scatta nella savana
+Animali: un branco di delfini segue la barca
+Animali: il gufo reale caccia nel silenzio della notte
+Animali: le formiche trasportano una briciola
+Animali: il tasso esce dalla tana al crepuscolo
+Animali: una lucertola prende il sole sul muretto
+Animali: il cinghiale grufola nel sottobosco
+Animali: le rondini costruiscono il nido sotto il tetto
+Animali: il pinguino imperatore affronta il gelo
+Animali: una mantide religiosa immobile sul ramo
+Animali: il granchio cammina di lato sulla sabbia
+Animali: i lupi ululano alla luna piena
+Animali: il colibrì batte le ali velocissimo
+Animali: una chiocciola esce dopo il temporale
+Animali: il canguro salta con il cucciolo nel marsupio
+Animali: l'aquila reale sorvola le vette montuose
+Animali: il cammello attraversa il deserto senza bere
+Viaggi: il check-in online prima di partire
+Viaggi: una mappa pieghevole tutta stropicciata
+Viaggi: il tramonto visto dal finestrino del treno
+Viaggi: una camera d'albergo con vista sul mare
+Viaggi: il timbro sul passaporto alla dogana
+Viaggi: una gita in barca lungo la costa
+Viaggi: il mercato locale pieno di spezie colorate
+Viaggi: una valigia chiusa sedendosi sopra
+Viaggi: il biglietto del museo prenotato in anticipo
+Viaggi: una sosta all'autogrill per un caffè
+Viaggi: il traghetto all'alba verso l'isola
+Viaggi: una passeggiata sul lungomare al tramonto
+Viaggi: il cambio di fuso orario dopo un lungo volo
+Viaggi: una guida turistica tra le mani
+Viaggi: il pernottamento in un rifugio alpino
+Viaggi: una strada panoramica a picco sul mare
+Viaggi: il bagaglio a mano nel vano superiore
+Viaggi: una piazza storica piena di tavolini
+Viaggi: il treno regionale che ferma in ogni stazione
+Viaggi: una foto ricordo davanti alla fontana
+Viaggi: il noleggio di una bicicletta in centro
+Viaggi: una serata in trattoria tipica
+Viaggi: il controllo di sicurezza in aeroporto
+Viaggi: una crociera tra i fiordi norvegesi
+Viaggi: il ritorno a casa con la valigia piena
+Viaggi: una camminata lungo un sentiero di montagna
+Viaggi: il biglietto ferroviario obliterato
+Viaggi: una vacanza improvvisata all'ultimo momento
+Viaggi: il faro all'estremità dell'isola
+Viaggi: una notte in tenda sotto il cielo stellato
+Viaggi: il ponte antico nel cuore della città
+Viaggi: una visita guidata al castello
+Viaggi: il suono delle onde dalla finestra aperta
+Viaggi: una valigia con una ruota rotta
+Cinema: la premiazione agli Oscar di Hollywood
+Cinema: un piano sequenza senza stacchi
+Cinema: il doppiatore italiano di un attore famoso
+Cinema: una scena tagliata al montaggio
+Cinema: il festival del cinema di Venezia
+Cinema: un film tratto da una storia vera
+Cinema: la locandina appesa fuori dal cinema
+Cinema: il ciak prima di iniziare le riprese
+Cinema: un lungometraggio d'animazione
+Cinema: la colonna sonora premiata con l'Oscar
+Cinema: un flashback nel passato del protagonista
+Cinema: il trucco prostetico sul volto dell'attore
+Cinema: una proiezione in anteprima nazionale
+Cinema: il monologo finale davanti alla cinepresa
+Cinema: un cortometraggio indipendente
+Cinema: la sceneggiatura originale del film
+Cinema: un cameo a sorpresa del regista
+Cinema: il finale aperto lascia spazio ai dubbi
+Cinema: una commedia romantica ambientata a Parigi
+Cinema: il direttore della fotografia cura le luci
+Cinema: un film western nel deserto americano
+Cinema: la sala cinematografica completamente piena
+Cinema: un sequel molto atteso dal pubblico
+Cinema: il doppiaggio sincronizzato al labiale
+Cinema: una pellicola restaurata in alta definizione
+Cinema: il produttore esecutivo del film
+Cinema: un thriller psicologico pieno di tensione
+Cinema: la scena post titoli di coda
+Cinema: un documentario sulla natura selvaggia
+Cinema: il tappeto rosso della serata di gala
+Cinema: una ripresa aerea con l'elicottero
+Cinema: il suono del proiettore nella sala
+Cinema: un attore non protagonista indimenticabile
+Cinema: la prima visione del venerdì sera
+Cinema: un musical con balli e canzoni
+Cinema: il montaggio alternato nella scena finale
+Storia: la caduta dell'Impero Romano d'Occidente
+Storia: la scoperta dell'America nel millequattrocentonovantadue
+Storia: le mura ciclopiche delle antiche città
+Storia: la rivoluzione industriale in Inghilterra
+Storia: i geroglifici scolpiti nei templi egizi
+Storia: l'unità d'Italia nel milleottocentosessantuno
+Storia: la biblioteca di Alessandria d'Egitto
+Storia: i cavalieri medievali in armatura
+Storia: la firma della Costituzione italiana
+Storia: gli affreschi della Cappella Sistina
+Storia: la via della seta tra Oriente e Occidente
+Storia: l'eruzione del Vesuvio su Pompei
+Storia: i filosofi dell'antica Grecia
+Storia: la presa della Bastiglia a Parigi
+Storia: i mosaici bizantini di Ravenna
+Storia: la nascita della scrittura cuneiforme
+Storia: le repubbliche marinare italiane
+Storia: il colosso di Rodi nel porto antico
+Storia: la costruzione del Colosseo a Roma
+Storia: le caravelle di Cristoforo Colombo
+Storia: il Rinascimento italiano a Firenze
+Storia: i nuraghi in pietra della Sardegna
+Storia: la stele di Rosetta decifrata
+Storia: l'impero di Alessandro Magno
+Storia: le antiche terme romane
+Storia: la scoperta della tomba di Tutankhamon
+Storia: i codici miniati dai monaci amanuensi
+Storia: la nascita della democrazia ad Atene
+Storia: il ponte di Tiberio a Rimini
+Storia: le conquiste di Giulio Cesare
+Storia: l'invenzione della bussola magnetica
+Storia: i castelli federiciani nel sud Italia
+Storia: la firma della Magna Carta
+Storia: gli acquedotti dell'antica Roma
+Storia: i mercanti veneziani in Oriente
+Storia: la torre di Pisa pendente
+Bimbi - Animali: la zebra ha le strisce bianche e nere
+Bimbi - Animali: il coccodrillo nuota nel fiume
+Bimbi - Animali: la tartaruga porta la casa sulla schiena
+Bimbi - Animali: il canguro fa grandi salti
+Bimbi - Animali: la gallina cova le uova nel pollaio
+Bimbi - Animali: il pulcino giallo pigola
+Bimbi - Animali: la papera nuota con i suoi anatroccoli
+Bimbi - Animali: il koala dorme sull'albero
+Bimbi - Animali: la volpe ha la coda folta
+Bimbi - Animali: il riccio ha tanti aculei
+Bimbi - Animali: il delfino gioca tra le onde
+Bimbi - Animali: la scimmietta salta di ramo in ramo
+Bimbi - Animali: l'ippopotamo fa il bagno nel fango
+Bimbi - Animali: il cammello ha due gobbe
+Bimbi - Animali: la formica lavora tutto il giorno
+Bimbi - Animali: il grillo canta la sera nel prato
+Bimbi - Animali: la rondine vola alta nel cielo
+Bimbi - Animali: il cerbiatto ha le macchie bianche
+Bimbi - Animali: la foca gioca con la palla
+Bimbi - Animali: il pappagallo ripete le parole
+Bimbi - Scuola: la tempera colorata sul foglio
+Bimbi - Scuola: il righello per fare le linee dritte
+Bimbi - Scuola: l'astuccio pieno di pennarelli
+Bimbi - Scuola: la lavagna verde con il gesso bianco
+Bimbi - Scuola: imparare a leggere le prime parole
+Bimbi - Scuola: la filastrocca imparata a memoria
+Bimbi - Scuola: il banco in prima fila
+Bimbi - Scuola: la festa di fine anno scolastico
+Bimbi - Scuola: il grembiule con il colletto bianco
+Bimbi - Scuola: la colla stick per i lavoretti
+Bimbi - Scuola: il diario con gli adesivi colorati
+Bimbi - Scuola: la lettura ad alta voce in classe
+Bimbi - Scuola: il disegno appeso sul muro
+Bimbi - Scuola: la pagella alla fine dell'anno
+Bimbi - Scuola: lo scuolabus giallo davanti al cancello
+Bimbi - Scuola: l'intervallo in cortile con gli amici
+Bimbi - Scuola: il temperamatite sul banco
+Bimbi - Scuola: la carta geografica appesa alla parete
+Bimbi - Scuola: imparare a scrivere in corsivo
+Bimbi - Scuola: il quaderno a righe per i temi
+Bimbi - Giochi: costruire una capanna con le coperte
+Bimbi - Giochi: il gioco dell'oca sul tavolo
+Bimbi - Giochi: saltare nelle pozzanghere con gli stivali
+Bimbi - Giochi: la trottola che gira veloce
+Bimbi - Giochi: il monopattino lungo il viale
+Bimbi - Giochi: giocare a campana disegnata col gesso
+Bimbi - Giochi: le biglie colorate sulla sabbia
+Bimbi - Giochi: il palloncino rosso legato al polso
+Bimbi - Giochi: fare le formine con la sabbia bagnata
+Bimbi - Giochi: il domino con le tessere di legno
+Bimbi - Giochi: la pista con le macchinine
+Bimbi - Giochi: il teatro dei burattini
+Bimbi - Giochi: giocare a mosca cieca in giardino
+Bimbi - Giochi: l'aeroplanino di carta vola in aria
+Bimbi - Giochi: il frisbee lanciato al parco
+Bimbi - Giochi: la girandola gira con il vento
+Bimbi - Giochi: il memory con le carte illustrate
+Bimbi - Giochi: fare il girotondo cantando
+Bimbi - Giochi: la piscina gonfiabile in giardino
+Bimbi - Giochi: il cavallo a dondolo nella cameretta
+Bimbi - Cibo: i pancake con lo sciroppo d'acero
+Bimbi - Cibo: le polpettine con il purè di patate
+Bimbi - Cibo: il ghiacciolo alla menta d'estate
+Bimbi - Cibo: i corn flakes croccanti nel latte
+Bimbi - Cibo: la pizza margherita con tanta mozzarella
+Bimbi - Cibo: i bastoncini di pesce dorati
+Bimbi - Cibo: il budino al cioccolato
+Bimbi - Cibo: le carote tagliate a bastoncino
+Bimbi - Cibo: il succo di frutta alla pera
+Bimbi - Cibo: gli gnocchi al pomodoro e basilico
+Bimbi - Cibo: la torta paradiso con lo zucchero a velo
+Bimbi - Cibo: le ciliegie rosse da mettere sulle orecchie
+Bimbi - Cibo: il panino morbido con la crema alla nocciola
+Bimbi - Cibo: la frittatina dolce con la marmellata
+Bimbi - Cibo: i biscotti a forma di stellina
+Bimbi - Cibo: la macedonia con tante banane e fragole
+Bimbi - Cibo: il purè di patate soffice
+Bimbi - Cibo: i taralli croccanti per merenda
+Bimbi - Cibo: la granita alla fragola con la panna
+Bimbi - Cibo: gli spaghetti al ragù
+Bimbi - Fiabe: la scarpetta di cristallo persa sulla scala
+Bimbi - Fiabe: lo specchio magico sulla parete
+Bimbi - Fiabe: il lupo cattivo soffia sulla casetta
+Bimbi - Fiabe: i tre porcellini costruiscono la casa
+Bimbi - Fiabe: la bella addormentata nel bosco
+Bimbi - Fiabe: il gatto con gli stivali astuto
+Bimbi - Fiabe: i fagioli magici crescono fino alle nuvole
+Bimbi - Fiabe: il flauto magico incanta tutti
+Bimbi - Fiabe: la lampada magica con il genio
+Bimbi - Fiabe: il brutto anatroccolo diventa un cigno
+Bimbi - Fiabe: la sirenetta nuota negli abissi
+Bimbi - Fiabe: il burattino di legno vuole diventare vero
+Bimbi - Fiabe: la strega cattiva sulla scopa volante
+Bimbi - Fiabe: il re con la corona d'oro
+Bimbi - Fiabe: la fata turchina esaudisce un desiderio
+Bimbi - Fiabe: il cavaliere sul cavallo bianco
+Bimbi - Fiabe: il ponte levatoio del castello
+Bimbi - Fiabe: la carrozza trasformata da una zucca
+Bimbi - Fiabe: il bosco incantato pieno di lucciole
+Bimbi - Fiabe: il libro delle favole della buonanotte
+Bimbi - Natura: le nuvole bianche sembrano pecorelle
+Bimbi - Natura: il vento fa ballare le foglie
+Bimbi - Natura: la rugiada bagna l'erba al mattino
+Bimbi - Natura: i girasoli seguono il sole
+Bimbi - Natura: il fiume scorre verso il mare
+Bimbi - Natura: le castagne cadono dai ricci in autunno
+Bimbi - Natura: la luna piena illumina il cielo
+Bimbi - Natura: i fiocchi di neve scendono leggeri
+Bimbi - Natura: il prato verde pieno di margherite
+Bimbi - Natura: le onde del mare si infrangono sugli scogli
+Bimbi - Natura: l'arcobaleno spunta dopo il temporale
+Bimbi - Natura: le foglie diventano gialle e rosse
+Bimbi - Natura: il temporale estivo rinfresca l'aria
+Bimbi - Natura: la sabbia calda sotto i piedi
+Bimbi - Natura: gli alberi in fiore a primavera
+Bimbi - Natura: il cielo stellato nelle notti d'agosto
+Bimbi - Natura: la brina ghiacciata sui rami
+Bimbi - Natura: il ruscelletto fresco in montagna
+Bimbi - Natura: le margherite nei campi in primavera
+Bimbi - Natura: il tramonto colora il cielo di arancione
+Bimbi - Feste: i fuochi d'artificio a Capodanno
+Bimbi - Feste: le frittelle dolci a Carnevale
+Bimbi - Feste: il presepe sotto l'albero di Natale
+Bimbi - Feste: la caccia alle uova di cioccolato
+Bimbi - Feste: i palloncini colorati alla festa di compleanno
+Bimbi - Feste: la letterina scritta a Babbo Natale
+Bimbi - Feste: le stelle filanti lanciate in aria
+Bimbi - Feste: il panettone con i canditi a Natale
+Bimbi - Feste: la zucca intagliata per Halloween
+Bimbi - Feste: i regali incartati con i fiocchi rossi
+Bimbi - Feste: la festa della mamma con un mazzo di fiori
+Bimbi - Feste: le candeline scintillanti sulla torta
+Bimbi - Feste: il costume da supereroe a Carnevale
+Bimbi - Feste: la tombola in famiglia durante le feste
+Bimbi - Feste: i dolci tipici della festa del paese
+Bimbi - Feste: il brindisi con il succo di frutta
+Bimbi - Feste: le luci colorate sui balconi a dicembre
+Bimbi - Feste: il biglietto d'auguri fatto a mano
+Bimbi - Feste: la pignatta piena di caramelle
+Bimbi - Feste: il canto di Natale intorno all'albero
+Tecnologia: il cavo USB collegato al contrario
+Tecnologia: la connessione Wi-Fi lenta la sera
+Tecnologia: il messaggio vocale lungo cinque minuti
+Tecnologia: lo schermo del telefono crepato
+Tecnologia: la memoria del cellulare sempre piena
+Tecnologia: il correttore automatico cambia le parole
+Tecnologia: le cuffie wireless scariche sul più bello
+Tecnologia: il telecomando perso tra i cuscini del divano
+Tecnologia: la stampante che finisce l'inchiostro nero
+Tecnologia: il computer che si riavvia da solo
+Tecnologia: la foto mossa al momento dello scatto
+Tecnologia: il codice di verifica arrivato per messaggio
+Tecnologia: la modalità aereo attivata per sbaglio
+Tecnologia: il caricatore portatile dimenticato scarico
+Tecnologia: la sveglia del telefono non suona
+Tecnologia: il cursore del mouse bloccato sullo schermo
+Tecnologia: la cartella piena di file da ordinare
+Tecnologia: il segnale GPS perso in galleria
+Tecnologia: la tastiera con un tasto incastrato
+Tecnologia: il router da riavviare quando manca internet
+Tecnologia: la batteria all'uno per cento
+Tecnologia: il messaggio inviato nella chat sbagliata
+Tecnologia: la modalità silenziosa dimenticata attiva
+Tecnologia: il cavo delle cuffie tutto annodato
+Tecnologia: l'aggiornamento del sistema durante la notte
+Tecnologia: lo schermo troppo luminoso al buio
+Tecnologia: il salvataggio automatico del documento
+Tecnologia: la ricerca vocale che non capisce
+Tecnologia: il trasferimento lento dei file pesanti
+Tecnologia: la notifica che arriva a notte fonda
+Tecnologia: il filtro antispam della posta elettronica
+Tecnologia: la batteria del telecomando da cambiare
+Tecnologia: il backup delle foto sul cloud
+Tecnologia: la luminosità automatica dello schermo
+Tecnologia: il QR code da inquadrare al ristorante
+Vita quotidiana: cercare gli occhiali mentre li hai in testa
+Vita quotidiana: il caffè rovesciato sulla tovaglia pulita
+Vita quotidiana: l'ombrello dimenticato a casa quando piove
+Vita quotidiana: il carrello della spesa con una ruota bloccata
+Vita quotidiana: il semaforo diventa rosso appena arrivi
+Vita quotidiana: la lavatrice finisce proprio quando esci
+Vita quotidiana: il pacco del corriere arriva mentre sei sotto la doccia
+Vita quotidiana: la lista della spesa dimenticata sul tavolo
+Vita quotidiana: il calzino spaiato uscito dalla lavatrice
+Vita quotidiana: la coda alla cassa più lenta del supermercato
+Vita quotidiana: il vicino che taglia l'erba la domenica mattina
+Vita quotidiana: la bolletta arrivata nella cassetta della posta
+Vita quotidiana: il letto rifatto appena svegli
+Vita quotidiana: la pianta sul balcone da annaffiare
+Vita quotidiana: il cambio di stagione nell'armadio
+Vita quotidiana: la passeggiata con il cane dopo cena
+Vita quotidiana: il telecomando lontano quando sei comodo
+Vita quotidiana: la finestra aperta per cambiare aria
+Vita quotidiana: il caffè preso al volo al bancone del bar
+Vita quotidiana: la borsa della palestra lasciata all'ingresso
+Vita quotidiana: il traffico dell'ora di punta in centro
+Vita quotidiana: la coperta calda sul divano d'inverno
+Vita quotidiana: il giornale letto con calma la domenica
+Vita quotidiana: la chiave che non gira nella serratura
+Vita quotidiana: il secchio della spazzatura da portare fuori
+Vita quotidiana: la telefonata lunga con un vecchio amico
+Vita quotidiana: il pranzo al sacco preparato la sera prima
+Vita quotidiana: la polvere sui mobili appena puliti
+Vita quotidiana: il biglietto dell'autobus cercato in tasca
+Vita quotidiana: la luce lasciata accesa in corridoio
+Vita quotidiana: il pisolino pomeridiano sul divano
+Vita quotidiana: la spesa pesante portata su per le scale
+Vita quotidiana: il profumo del bucato appena lavato
+Vita quotidiana: la sveglia puntata per il lunedì mattina
+Vita quotidiana: un sorriso scambiato con il vicino sulle scale
+Modi di dire: avere la testa fra le nuvole
+Modi di dire: prendere due piccioni con una fava
+Modi di dire: essere al settimo cielo
+Modi di dire: gettare la spugna
+Modi di dire: avere il pollice verde
+Modi di dire: rompere il ghiaccio
+Modi di dire: mettere il carro davanti ai buoi
+Modi di dire: fare di tutta l'erba un fascio
+Modi di dire: avere un diavolo per capello
+Modi di dire: cadere dalla padella nella brace
+Modi di dire: tagliare la testa al toro
+Modi di dire: piangere sul latte versato
+Modi di dire: essere in alto mare
+Modi di dire: arrampicarsi sugli specchi
+Modi di dire: prendere lucciole per lanterne
+Modi di dire: fare orecchie da mercante
+Modi di dire: avere le mani in pasta
+Modi di dire: mettere la pulce nell'orecchio
+Modi di dire: rimanere con un pugno di mosche
+Modi di dire: toccare il cielo con un dito
+Modi di dire: avere la botte piena e la moglie ubriaca
+Modi di dire: stringere la cinghia
+Modi di dire: sputare il rospo
+Modi di dire: non avere peli sulla lingua
+Modi di dire: fare il passo più lungo della gamba
+Modi di dire: dormire sugli allori
+Modi di dire: cercare un ago in un pagliaio
+Modi di dire: avere la memoria di un elefante
+Modi di dire: gettare benzina sul fuoco
+Modi di dire: essere una mosca bianca
+Modi di dire: costare un occhio della testa
+Modi di dire: vivere sugli allori
+Modi di dire: parlare al vento
+Modi di dire: stare con le mani in mano
+Modi di dire: andare a gonfie vele
+Modi di dire: avere l'argento vivo addosso
+Modi di dire: fare buon viso a cattivo gioco
+Modi di dire: mettere i bastoni tra le ruote
+Modi di dire: passare una notte in bianco
+Modi di dire: avere il cuore d'oro
+Mestieri: il fornaio impasta il pane di notte
+Mestieri: il falegname pialla la tavola di legno
+Mestieri: il fabbro batte il ferro sull'incudine
+Mestieri: il sarto prende le misure per l'abito
+Mestieri: l'idraulico ripara il tubo che perde
+Mestieri: il meccanico controlla il motore in officina
+Mestieri: il postino consegna le lettere al mattino
+Mestieri: il giardiniere pota le siepi del parco
+Mestieri: il calzolaio risuola le scarpe consumate
+Mestieri: il pescatore ritira le reti all'alba
+Mestieri: il pasticcere decora la torta con la panna
+Mestieri: il muratore alza il muro con i mattoni
+Mestieri: l'elettricista collega i fili nel quadro
+Mestieri: il barbiere affila il rasoio in bottega
+Mestieri: il bibliotecario sistema i libri sugli scaffali
+Mestieri: il veterinario visita il cane nell'ambulatorio
+Mestieri: l'architetto disegna la pianta della casa
+Mestieri: il vigile del fuoco spegne l'incendio nel bosco
+Mestieri: il giornalista scrive l'articolo per il giornale
+Mestieri: il ceramista modella l'argilla al tornio
+Mestieri: l'apicoltore raccoglie il miele dagli alveari
+Mestieri: il farmacista prepara la medicina al banco
+Mestieri: il restauratore pulisce il dipinto antico
+Mestieri: l'orologiaio ripara gli ingranaggi minuscoli
+Mestieri: il contadino ara il campo con il trattore
+Mestieri: il tipografo stampa i manifesti colorati
+Mestieri: il sommelier consiglia il vino adatto
+Mestieri: il geologo studia le rocce della montagna
+Mestieri: il capitano guida la nave nel porto
+Mestieri: il liutaio costruisce un violino a mano
+Mestieri: l'imbianchino tinteggia le pareti di bianco
+Mestieri: il fotografo scatta il ritratto in studio
+Mestieri: il pastore porta il gregge al pascolo
+Mestieri: l'ottico regola le lenti degli occhiali
+Mestieri: il panettiere sforna i cornetti caldi
+Natura: il ruscello scorre limpido tra i sassi
+Natura: la nebbia avvolge la valle al mattino
+Natura: il vento piega i rami dei salici
+Natura: i fiori di ciliegio sbocciano a primavera
+Natura: il muschio verde cresce sulle pietre umide
+Natura: le foglie secche scricchiolano sotto i passi
+Natura: l'alba colora di rosa le cime dei monti
+Natura: il temporale estivo scarica fulmini in cielo
+Natura: la pineta profuma di resina al sole
+Natura: il ghiacciaio scende lento lungo il pendio
+Natura: i papaveri rossi colorano il campo di grano
+Natura: la risacca del mare leviga i ciottoli
+Natura: il bosco di faggi si tinge d'oro in autunno
+Natura: la sorgente d'acqua fresca sgorga dalla roccia
+Natura: il cielo stellato lontano dalle luci della città
+Natura: la brina copre i prati nelle mattine d'inverno
+Natura: le radici profonde dell'albero secolare
+Natura: il tramonto infuocato si specchia nel lago
+Natura: la rugiada brilla sulle ragnatele all'alba
+Natura: il vento di maestrale soffia dal mare
+Natura: i girasoli in fiore lungo la strada di campagna
+Natura: la cascata si tuffa nella pozza cristallina
+Natura: il profumo della terra bagnata dopo la pioggia
+Natura: le dune di sabbia modellate dal vento
+Natura: il canto delle cicale nelle ore più calde
+Natura: la neve fresca attutisce ogni rumore nel bosco
+Natura: gli ulivi secolari con i tronchi contorti
+Natura: l'arcobaleno doppio dopo un acquazzone
+Natura: i licheni colorati sulle rocce di montagna
+Natura: la brezza marina rinfresca la serata estiva
+Natura: il sottobosco ricco di felci e funghi
+Natura: le onde spumeggianti durante la mareggiata
+Natura: il sole filtrato tra le fronde degli alberi
+Natura: la valanga di neve scende dal crinale
+Natura: il profumo dei fiori d'arancio in primavera
+Chimica: la reazione tra acido e base
+Chimica: il numero atomico dell'ossigeno
+Chimica: la distillazione frazionata del petrolio
+Chimica: il legame covalente tra due atomi
+Chimica: la cartina tornasole cambia colore
+Chimica: il punto di fusione del ferro
+Chimica: una soluzione satura di sale
+Chimica: la combustione completa del metano
+Chimica: il catalizzatore accelera la reazione
+Chimica: la tavola periodica degli elementi chimici
+Chimica: l'ossidazione del ferro formata dalla ruggine
+Chimica: la molecola dell'acqua composta da idrogeno e ossigeno
+Chimica: il ph neutro dell'acqua distillata
+Chimica: la fermentazione alcolica del mosto
+Chimica: il precipitato sul fondo della provetta
+Chimica: la sublimazione del ghiaccio secco
+Chimica: gli isotopi radioattivi del carbonio
+Chimica: la titolazione acido base in laboratorio
+Chimica: il gas nobile elio dentro il palloncino
+Chimica: la polimerizzazione delle materie plastiche
+Chimica: l'elettrolisi dell'acqua in laboratorio
+Chimica: il numero di Avogadro nella mole
+Chimica: la densità dell'olio minore dell'acqua
+Chimica: il becco Bunsen scalda l'ampolla di vetro
+Chimica: la cristallizzazione dello zucchero
+Chimica: gli elettroni orbitano attorno al nucleo
+Chimica: la valenza chimica degli elementi
+Chimica: il solvente scioglie la sostanza solida
+Chimica: l'anidride carbonica frizzante nelle bibite
+Chimica: il metallo alcalino reagisce con l'acqua
+Chimica: la cromatografia separa i pigmenti
+Chimica: il peso molecolare del composto
+Chimica: la riduzione e l'ossidazione redox
+Chimica: l'acido cloridrico concentrato
+Chimica: la sintesi dell'ammoniaca ad alta pressione
