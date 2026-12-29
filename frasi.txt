@@ -1,0 +1,383 @@
+Cucina: spaghetti aglio olio e peperoncino
+Cucina: parmigiana di melanzane
+Cucina: il profumo del pane appena sfornato
+Cucina: un pizzico di sale nella pasta
+Cucina: la torta di mele della nonna
+Ingegneria: il progetto di un ponte sospeso
+Ingegneria: calcolare il cemento armato
+Ingegneria: un circuito stampato
+Ingegneria: la turbina della centrale elettrica
+Ingegneria: il collaudo di un nuovo motore
+Narrativa: il colpo di scena finale
+Narrativa: un investigatore sulle tracce del colpevole
+Narrativa: c'era una volta un castello incantato
+Narrativa: il protagonista parte per un lungo viaggio
+Narrativa: un manoscritto dimenticato in soffitta
+Scienza: la forza di gravità
+Scienza: un esperimento in laboratorio
+Scienza: i pianeti del sistema solare
+Scienza: la velocità della luce
+Scienza: osservare le cellule al microscopio
+Geografia: le cime innevate delle Alpi
+Geografia: un vulcano in mezzo al mare
+Geografia: il deserto con le dune di sabbia
+Geografia: le spiagge della Calabria
+Geografia: un fiume che attraversa la pianura
+Sport: un calcio di rigore all'ultimo minuto
+Sport: la maratona sotto la pioggia
+Sport: una schiacciata a fil di rete
+Sport: la volata finale in bicicletta
+Sport: il tuffo dal trampolino
+Musica: un assolo di chitarra elettrica
+Musica: il direttore d'orchestra
+Musica: cantare sotto la doccia
+Musica: il ritmo della batteria
+Musica: un concerto in piazza d'estate
+Proverbi: chi dorme non piglia pesci
+Proverbi: a caval donato non si guarda in bocca
+Proverbi: chi va piano va sano e va lontano
+Proverbi: l'appetito vien mangiando
+Proverbi: non tutte le ciambelle riescono col buco
+Cucina: risotto ai funghi porcini
+Cucina: una teglia di lasagne fumanti
+Cucina: il sugo che borbotta piano
+Cucina: pane burro e marmellata
+Cucina: una grigliata di pesce fresco
+Cucina: le polpette al pomodoro
+Cucina: il gelato che si scioglie
+Cucina: un caffè appena fatto
+Cucina: la crostata di albicocche
+Cucina: peperoncino calabrese piccante
+Cucina: impastare la pizza a mano
+Cucina: una macedonia di frutta
+Cucina: le zeppole di San Giuseppe
+Cucina: il brodo nelle sere d'inverno
+Cucina: olive schiacciate e pane caldo
+Cucina: la frittata di cipolle
+Cucina: un tagliere di salumi
+Cucina: la scarpetta nel piatto
+Cucina: il lievito che fa crescere l'impasto
+Cucina: cannoli ripieni di ricotta
+Cucina: una spremuta di arance
+Ingegneria: una diga di montagna
+Ingegneria: il calcolo delle strutture
+Ingegneria: la galleria sotto la montagna
+Ingegneria: un robot da officina
+Ingegneria: il disegno tecnico in scala
+Ingegneria: pannelli solari sul tetto
+Ingegneria: una gru nel cantiere
+Ingegneria: gli ingranaggi dell'orologio
+Ingegneria: la linea ad alta velocità
+Ingegneria: un satellite per le telecomunicazioni
+Ingegneria: la stampante in tre dimensioni
+Ingegneria: il motore a scoppio
+Ingegneria: un acquedotto romano
+Ingegneria: la fibra ottica
+Ingegneria: le fondamenta del grattacielo
+Ingegneria: una pala eolica
+Ingegneria: il prototipo da collaudare
+Ingegneria: la saldatura del telaio
+Ingegneria: un algoritmo di controllo
+Ingegneria: la pressione nelle tubature
+Ingegneria: il ponte levatoio
+Narrativa: una lettera mai spedita
+Narrativa: il mistero della stanza chiusa
+Narrativa: un eroe senza mantello
+Narrativa: la mappa di un tesoro nascosto
+Narrativa: il narratore non dice tutto
+Narrativa: un finale che lascia senza fiato
+Narrativa: la principessa salva sé stessa
+Narrativa: un naufrago su un'isola deserta
+Narrativa: il diario trovato nel cassetto
+Narrativa: una profezia difficile da capire
+Narrativa: il drago che dorme nella grotta
+Narrativa: un viaggio indietro nel tempo
+Narrativa: il maggiordomo ha un alibi
+Narrativa: due gemelli scambiati alla nascita
+Narrativa: la casa infestata dai fantasmi
+Narrativa: un amore nato in treno
+Narrativa: il capitolo che manca
+Narrativa: una porta che non si apre mai
+Narrativa: il cavaliere e il suo scudiero
+Narrativa: un segreto di famiglia
+Narrativa: la biblioteca dei libri perduti
+Scienza: l'acqua bolle a cento gradi
+Scienza: la tavola degli elementi
+Scienza: un telescopio puntato sulle stelle
+Scienza: il battito del cuore
+Scienza: la fotosintesi delle piante
+Scienza: uno scheletro di dinosauro
+Scienza: il campo magnetico terrestre
+Scienza: una reazione chimica esplosiva
+Scienza: le fasi della luna
+Scienza: il codice genetico
+Scienza: l'energia del sole
+Scienza: un buco nero al centro della galassia
+Scienza: la catena alimentare
+Scienza: il punto di congelamento
+Scienza: una cometa con la sua coda
+Scienza: i neuroni del cervello
+Scienza: l'eclissi totale
+Scienza: la teoria da dimostrare
+Scienza: il termometro segna la febbre
+Scienza: gli anelli di Saturno
+Scienza: una scoperta per caso
+Geografia: il lago circondato dai monti
+Geografia: la punta dello stivale
+Geografia: una capitale sul fiume
+Geografia: il mare Ionio e il Tirreno
+Geografia: la foresta tropicale
+Geografia: i ghiacci del Polo Nord
+Geografia: una penisola a forma di stivale
+Geografia: le colline piene di ulivi
+Geografia: la cascata più alta
+Geografia: un arcipelago di piccole isole
+Geografia: il confine tra due stati
+Geografia: la steppa senza alberi
+Geografia: i boschi della Sila
+Geografia: una scogliera a picco
+Geografia: la sorgente del fiume
+Geografia: il canale tra due mari
+Geografia: la laguna di Venezia
+Geografia: un altopiano ventoso
+Geografia: i faraglioni di Capri
+Geografia: la linea dell'equatore
+Geografia: il golfo di Squillace
+Sport: il portiere para il rigore
+Sport: una staffetta mozzafiato
+Sport: il canestro allo scadere
+Sport: la medaglia d'oro olimpica
+Sport: un fuorigioco molto discusso
+Sport: la scalata in solitaria
+Sport: lo slalom sulla neve fresca
+Sport: il servizio vincente
+Sport: la curva dei tifosi
+Sport: un allenamento sotto il sole
+Sport: il record del mondo
+Sport: la partita ai tempi supplementari
+Sport: una bracciata dopo l'altra
+Sport: il salto con l'asta
+Sport: la maglia del capitano
+Sport: un torneo di bocce in spiaggia
+Sport: il fischio dell'arbitro
+Sport: la corsa campestre
+Sport: un tiro da centrocampo
+Sport: la scherma in pedana
+Sport: il podio con lo spumante
+Musica: una serenata sotto il balcone
+Musica: il coro della domenica
+Musica: le corde del violino
+Musica: un vecchio disco in vinile
+Musica: la tarantella in piazza
+Musica: stonare al karaoke
+Musica: il ritornello che non esce dalla testa
+Musica: la banda del paese
+Musica: un pianoforte a coda
+Musica: le cuffie sempre nelle orecchie
+Musica: l'organetto del nonno
+Musica: una ninna nanna sussurrata
+Musica: lo spartito sul leggio
+Musica: il sassofono nella notte
+Musica: ballare fino all'alba
+Musica: il microfono che fischia
+Musica: una chitarra attorno al falò
+Musica: il tamburello che dà il tempo
+Musica: l'applauso del pubblico
+Musica: la prova prima del concerto
+Musica: un duetto improvvisato
+Proverbi: rosso di sera bel tempo si spera
+Proverbi: tra il dire e il fare c'è di mezzo il mare
+Proverbi: l'unione fa la forza
+Proverbi: meglio tardi che mai
+Proverbi: chi trova un amico trova un tesoro
+Proverbi: il mattino ha l'oro in bocca
+Proverbi: la gatta frettolosa fece i gattini ciechi
+Proverbi: non è tutto oro quel che luccica
+Proverbi: paese che vai usanza che trovi
+Proverbi: l'abito non fa il monaco
+Proverbi: chi la fa l'aspetti
+Proverbi: a mali estremi estremi rimedi
+Proverbi: sbagliando si impara
+Proverbi: ride bene chi ride ultimo
+Proverbi: una rondine non fa primavera
+Proverbi: moglie e buoi dei paesi tuoi
+Proverbi: can che abbaia non morde
+Proverbi: chi fa da sé fa per tre
+Proverbi: il lupo perde il pelo ma non il vizio
+Proverbi: il gioco è bello quando dura poco
+Proverbi: volere è potere
+Animali: un gatto sul davanzale
+Animali: il cane che scodinzola felice
+Animali: una famiglia di ricci
+Animali: il volo delle cicogne
+Animali: un delfino salta tra le onde
+Animali: la tartaruga va in letargo
+Animali: lo scoiattolo nasconde le ghiande
+Animali: un gregge di pecore
+Animali: il canto del gallo all'alba
+Animali: le formiche in fila indiana
+Animali: un pavone apre la coda
+Animali: il lupo della Sila
+Viaggi: il passaporto dimenticato a casa
+Viaggi: un treno in forte ritardo
+Viaggi: la coda al casello
+Viaggi: una tenda piantata sotto le stelle
+Viaggi: le foto davanti al monumento
+Viaggi: il traghetto per la Sicilia
+Viaggi: una cartolina agli amici
+Viaggi: perdersi nei vicoli del centro
+Viaggi: il volo low cost all'alba
+Viaggi: la scorta di panini per il viaggio
+Cinema: una sala buia e i popcorn
+Cinema: i titoli di coda
+Cinema: la scena dell'inseguimento
+Cinema: un film in bianco e nero
+Cinema: la controfigura coraggiosa
+Cinema: il regista grida azione
+Cinema: un attore alle prime armi
+Cinema: il biglietto dell'ultimo spettacolo
+Storia: le piramidi degli antichi egizi
+Storia: i gladiatori nell'arena
+Storia: la scoperta del fuoco
+Storia: un castello medievale
+Storia: le navi dei grandi esploratori
+Storia: l'invenzione della stampa
+Storia: i Bronzi di Riace
+Storia: la Magna Grecia
+Bimbi - Animali: il cane abbaia
+Bimbi - Animali: il gatto fa le fusa
+Bimbi - Animali: la mucca dà il latte
+Bimbi - Animali: un coniglio con le orecchie lunghe
+Bimbi - Animali: la giraffa ha il collo lungo
+Bimbi - Animali: il leone ruggisce forte
+Bimbi - Animali: una rana nello stagno
+Bimbi - Animali: il pinguino sul ghiaccio
+Bimbi - Animali: la farfalla colorata
+Bimbi - Animali: un elefante con la proboscide
+Bimbi - Animali: il pesciolino rosso
+Bimbi - Animali: la pecora fa la lana
+Bimbi - Animali: una coccinella sulla foglia
+Bimbi - Animali: il cavallo corre nel prato
+Bimbi - Animali: la scimmia mangia la banana
+Bimbi - Animali: un orso goloso di miele
+Bimbi - Animali: le api nell'alveare
+Bimbi - Animali: il gufo sveglio di notte
+Bimbi - Animali: la lumaca va piano piano
+Bimbi - Animali: una balena gigante
+Bimbi - Scuola: lo zaino pieno di libri
+Bimbi - Scuola: la campanella della ricreazione
+Bimbi - Scuola: una scatola di pastelli
+Bimbi - Scuola: la maestra alla lavagna
+Bimbi - Scuola: il compagno di banco
+Bimbi - Scuola: imparare le tabelline
+Bimbi - Scuola: la merenda nello zainetto
+Bimbi - Scuola: un disegno con il sole
+Bimbi - Scuola: la gita di primavera
+Bimbi - Scuola: il quaderno a quadretti
+Bimbi - Scuola: la gomma per cancellare
+Bimbi - Scuola: fare i compiti di matematica
+Bimbi - Scuola: la recita di Natale
+Bimbi - Scuola: l'ora di ginnastica
+Bimbi - Scuola: il primo giorno di scuola
+Bimbi - Giochi: giocare a nascondino
+Bimbi - Giochi: la palla rimbalza
+Bimbi - Giochi: un castello di costruzioni
+Bimbi - Giochi: l'altalena al parco
+Bimbi - Giochi: lo scivolo più alto
+Bimbi - Giochi: un aquilone nel vento
+Bimbi - Giochi: il salto con la corda
+Bimbi - Giochi: una bambola di pezza
+Bimbi - Giochi: il trenino di legno
+Bimbi - Giochi: la caccia al tesoro
+Bimbi - Giochi: le bolle di sapone
+Bimbi - Giochi: un puzzle da cento pezzi
+Bimbi - Giochi: andare in bicicletta
+Bimbi - Giochi: la battaglia con i cuscini
+Bimbi - Giochi: il girotondo in cortile
+Bimbi - Cibo: latte e biscotti
+Bimbi - Cibo: un gelato alla fragola
+Bimbi - Cibo: la pasta al pomodoro
+Bimbi - Cibo: una fetta di anguria
+Bimbi - Cibo: la torta con le candeline
+Bimbi - Cibo: le patatine fritte
+Bimbi - Cibo: una spremuta d'arancia
+Bimbi - Cibo: il panino con il prosciutto
+Bimbi - Cibo: la cioccolata calda
+Bimbi - Cibo: le fragole con la panna
+Bimbi - Cibo: una mela rossa
+Bimbi - Cibo: lo zucchero filato
+Bimbi - Fiabe: c'era una volta un re
+Bimbi - Fiabe: il drago sputa fuoco
+Bimbi - Fiabe: la bacchetta magica
+Bimbi - Fiabe: un principe coraggioso
+Bimbi - Fiabe: la casetta nel bosco
+Bimbi - Fiabe: il tappeto volante
+Bimbi - Fiabe: una fata con le ali
+Bimbi - Fiabe: il gigante buono
+Bimbi - Fiabe: la pozione della strega
+Bimbi - Fiabe: il tesoro dei pirati
+Bimbi - Fiabe: un unicorno bianco
+Bimbi - Fiabe: e vissero felici e contenti
+Bimbi - Natura: il sole splende in cielo
+Bimbi - Natura: la neve sui tetti
+Bimbi - Natura: una coperta di foglie
+Bimbi - Natura: il seme diventa pianta
+Bimbi - Natura: le stelle di notte
+Bimbi - Natura: un fiore che sboccia
+Bimbi - Natura: la pioggia sui vetri
+Bimbi - Natura: il pupazzo di neve
+Bimbi - Natura: una conchiglia sulla spiaggia
+Bimbi - Natura: l'arcobaleno ha sette colori
+Bimbi - Feste: la calza della Befana
+Bimbi - Feste: l'uovo di Pasqua con sorpresa
+Bimbi - Feste: le maschere di Carnevale
+Bimbi - Feste: l'albero pieno di luci
+Bimbi - Feste: soffiare sulle candeline
+Bimbi - Feste: i regali sotto l'albero
+Bimbi - Feste: coriandoli e stelle filanti
+Cucina: gli gnocchi del giovedì
+Cucina: una zuppa di legumi
+Cucina: il pesto fatto col mortaio
+Cucina: melanzane ripiene al forno
+Cucina: il soffritto di carote e sedano
+Cucina: una granita al limone
+Cucina: la marmellata fatta in casa
+Cucina: il forno a legna
+Animali: un branco di lupi
+Animali: il letargo del ghiro
+Animali: le rondini tornano a primavera
+Animali: un polpo cambia colore
+Animali: il cervo perde le corna
+Animali: una civetta sul tetto
+Viaggi: la sveglia prima dell'alba
+Viaggi: un weekend fuori porta
+Viaggi: la valigia persa in aeroporto
+Viaggi: il navigatore sbaglia strada
+Viaggi: una crociera nel Mediterraneo
+Viaggi: il rifugio in alta montagna
+Cinema: il cinema sotto le stelle
+Cinema: una commedia tutta da ridere
+Cinema: la colonna sonora
+Cinema: gli effetti speciali
+Cinema: il primo piano dell'attrice
+Cinema: un colpo di scena sul finale
+Storia: le legioni di Roma antica
+Storia: la ruota cambiò il mondo
+Storia: i templi di Agrigento
+Storia: le botteghe del Rinascimento
+Storia: il primo uomo sulla Luna
+Storia: le pitture nelle caverne
+Tecnologia: la batteria quasi scarica
+Tecnologia: una password dimenticata
+Tecnologia: il telefono senza campo
+Tecnologia: la videochiamata con i parenti
+Tecnologia: un aggiornamento infinito
+Tecnologia: il caricabatterie introvabile
+Tecnologia: la foto sfocata
+Vita quotidiana: le chiavi sempre smarrite
+Vita quotidiana: la fila alla posta
+Vita quotidiana: il parcheggio sotto casa
+Vita quotidiana: la sveglia rimandata tre volte
+Vita quotidiana: una chiacchierata dal balcone
+Vita quotidiana: la spesa del sabato mattina
+Vita quotidiana: il bucato steso al sole

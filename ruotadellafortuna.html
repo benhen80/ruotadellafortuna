@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gira la Frase</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap">
+<style>
+:root{--ink:#1d1456;--white:#fff;--sun:#ffd21f;--pink:#ff3d7f;--sky:#22c7e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#3a27b0 radial-gradient(circle at 50% 0,#6247e8,#291a80 75%) fixed;color:var(--white);font-family:Fredoka,"Trebuchet MS",sans-serif;min-height:100vh;padding:2vmin 4vmin;font-size:2.4vmin}
+button,input,textarea{font:inherit}
+button{background:var(--sun);color:var(--ink);border:0;border-radius:2em;padding:.5em 1.3em;font-weight:700;cursor:pointer;box-shadow:0 .25em 0 #0005}
+button:active{transform:translateY(.15em);box-shadow:none}
+button:disabled{opacity:.3;cursor:default}
+button:focus-visible{outline:.25em solid var(--white)}
+input,textarea{background:var(--white);color:var(--ink);border:0;border-radius:1em;padding:.6em 1em;width:100%}
+.hide{display:none!important}
+h1{font-size:11vmin;text-align:center;color:var(--sun);text-shadow:0 .08em 0 var(--pink)}
+#setup{max-width:70vmin;margin:auto;display:grid;gap:1.8vmin;text-align:center}
+header{display:flex;justify-content:space-between;align-items:center;gap:2vmin}
+#cat{font-size:4vmin;font-weight:700;background:var(--pink);padding:.1em .9em;border-radius:2em}
+#board{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:1.5vmin 4vmin;min-height:32vh;margin:1vmin 0}
+.word{display:flex;gap:.7vmin}
+.cell{width:5.6vmin;height:8vmin;background:var(--white);color:var(--ink);font-size:5.4vmin;font-weight:700;display:grid;place-items:center;border-radius:1.2vmin;box-shadow:0 .8vmin 0 #0004}
+.cell.punct{background:none;color:var(--white);box-shadow:none;width:2.5vmin}
+main{display:grid;grid-template-columns:auto 1fr;gap:5vmin;align-items:center}
+#wheelbox{position:relative;width:52vmin;height:52vmin}
+#wheel{width:100%;height:100%;border-radius:50%;border:1.2vmin solid var(--white);box-shadow:0 0 5vmin #0006;transition:transform 4s cubic-bezier(.15,.7,.15,1)}
+#wheelbox:after{content:"";position:absolute;top:-2vmin;left:calc(50% - 3vmin);border:3vmin solid transparent;border-top:7vmin solid var(--sun);border-bottom:0;filter:drop-shadow(0 .5vmin 0 #0008)}
+#players{display:flex;gap:1.5vmin}
+.pl{flex:1;background:#fff2;border-radius:2.5vmin;padding:1.2vmin;text-align:center}
+.pl.on{background:var(--white);color:var(--ink);transform:scale(1.06)}
+.pl b{display:block;font-size:6vmin;line-height:1.1}
+#msg{font-size:3.4vmin;min-height:2.6em;margin:1.5vmin 0;display:flex;align-items:center}
+#actions{display:flex;gap:1.5vmin;flex-wrap:wrap;margin-bottom:2vmin}
+#actions #spin{background:var(--pink);color:var(--white)}
+#actions #skip{background:none;color:var(--white);box-shadow:none;text-decoration:underline}
+#keys{display:flex;flex-wrap:wrap;gap:1vmin}
+#keys button{width:5.6vmin;padding:.4em 0;background:var(--white);border-radius:1.2vmin}
+#keys button.v{background:var(--sky)}
+@media(max-width:700px),(orientation:portrait){main{grid-template-columns:1fr;justify-items:center}}
+</style>
+</head>
+<body>
+
+<section id="setup">
+  <h1>Gira la Frase</h1>
+  <p>Scrivete i nomi (da 2 a 4 giocatori o squadre).</p>
+  <input class="name" value="Squadra 1" aria-label="Nome 1">
+  <input class="name" value="Squadra 2" aria-label="Nome 2">
+  <input class="name" placeholder="Terzo (facoltativo)" aria-label="Nome 3">
+  <input class="name" placeholder="Quarto (facoltativo)" aria-label="Nome 4">
+  <label>Numero di manche <input id="rounds" type="number" min="1" max="15" value="5"></label>
+  <label><input id="kids" type="checkbox" style="width:auto"> Solo frasi per bambini</label>
+  <button id="start">Inizia a giocare</button>
+</section>
+
+<section id="game" class="hide">
+  <header><div id="cat"></div><div><span id="round"></span> <button id="full">Schermo intero</button></div></header>
+  <div id="board"></div>
+  <main>
+    <div id="wheelbox"><canvas id="wheel" width="800" height="800"></canvas></div>
+    <div>
+      <div id="players"></div>
+      <div id="msg" role="status"></div>
+      <div id="actions">
+        <button id="spin">Gira la ruota (spazio)</button>
+        <button id="buy">Compra vocale (250 €)</button>
+        <button id="solve">Risolvi</button>
+        <button id="skip">Cambia frase</button>
+        <button id="next" class="hide">Prossima manche</button>
+      </div>
+      <div id="solvebox" class="hide">
+        <input id="guess" placeholder="Scrivete la frase e premete Invio" autocomplete="off">
+      </div>
+      <div id="keys"></div>
+    </div>
+  </main>
+</section>
+
+<script>
+const BANK = `Cucina: spaghetti aglio olio e peperoncino
+Cucina: parmigiana di melanzane
+Cucina: il profumo del pane appena sfornato
+Cucina: un pizzico di sale nella pasta
+Cucina: la torta di mele della nonna
+Ingegneria: il progetto di un ponte sospeso
+Ingegneria: calcolare il cemento armato
+Ingegneria: un circuito stampato
+Ingegneria: la turbina della centrale elettrica
+Ingegneria: il collaudo di un nuovo motore
+Narrativa: il colpo di scena finale
+Narrativa: un investigatore sulle tracce del colpevole
+Narrativa: c'era una volta un castello incantato
+Narrativa: il protagonista parte per un lungo viaggio
+Narrativa: un manoscritto dimenticato in soffitta
+Scienza: la forza di gravità
+Scienza: un esperimento in laboratorio
+Scienza: i pianeti del sistema solare
+Scienza: la velocità della luce
+Scienza: osservare le cellule al microscopio
+Geografia: le cime innevate delle Alpi
+Geografia: un vulcano in mezzo al mare
+Geografia: il deserto con le dune di sabbia
+Geografia: le spiagge della Calabria
+Geografia: un fiume che attraversa la pianura
+Sport: un calcio di rigore all'ultimo minuto
+Sport: la maratona sotto la pioggia
+Sport: una schiacciata a fil di rete
+Sport: la volata finale in bicicletta
+Sport: il tuffo dal trampolino
+Musica: un assolo di chitarra elettrica
+Musica: il direttore d'orchestra
+Musica: cantare sotto la doccia
+Musica: il ritmo della batteria
+Musica: un concerto in piazza d'estate
+Proverbi: chi dorme non piglia pesci
+Proverbi: a caval donato non si guarda in bocca
+Proverbi: chi va piano va sano e va lontano
+Proverbi: l'appetito vien mangiando
+Proverbi: non tutte le ciambelle riescono col buco`;
+
+const BANK_KIDS=`Bimbi - Animali: il cane abbaia
+Bimbi - Animali: il gatto fa le fusa
+Bimbi - Animali: la mucca dà il latte
+Bimbi - Animali: un coniglio con le orecchie lunghe
+Bimbi - Animali: la giraffa ha il collo lungo
+Bimbi - Animali: il leone ruggisce forte
+Bimbi - Animali: una rana nello stagno
+Bimbi - Animali: il pinguino sul ghiaccio
+Bimbi - Animali: la farfalla colorata
+Bimbi - Animali: un elefante con la proboscide
+Bimbi - Animali: il pesciolino rosso
+Bimbi - Animali: la pecora fa la lana
+Bimbi - Animali: una coccinella sulla foglia
+Bimbi - Animali: il cavallo corre nel prato
+Bimbi - Animali: la scimmia mangia la banana
+Bimbi - Animali: un orso goloso di miele
+Bimbi - Animali: le api nell'alveare
+Bimbi - Animali: il gufo sveglio di notte
+Bimbi - Animali: la lumaca va piano piano
+Bimbi - Animali: una balena gigante`;
+
+const SLICES=[300,500,200,"PASSA",400,700,250,"PERDI TUTTO",350,600,200,1000,450,"PASSA",550,800];
+const COLORS=["#ffd21f","#ff3d7f","#22c7e8","#ffffff"];
+const VOWELS="AEIOU", ABC="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const $=id=>document.getElementById(id);
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase();
+const clean=s=>norm(s).replace(/[^A-Z0-9]/g,"");
+let players, turn, round, total, phrase, used, phase, value, angle=0, audio;
+
+function beep(freq,dur=.12){
+  try{
+    audio=audio||new AudioContext();
+    const o=audio.createOscillator(), g=audio.createGain();
+    o.frequency.value=freq; g.gain.value=.08;
+    o.connect(g); g.connect(audio.destination);
+    o.start(); o.stop(audio.currentTime+dur);
+  }catch(e){}
+}
+
+function drawWheel(){
+  const c=$("wheel").getContext("2d"), a=Math.PI*2/SLICES.length;
+  SLICES.forEach((s,i)=>{
+    const from=i*a-Math.PI/2;
+    const color=s==="PERDI TUTTO"?"#111":s==="PASSA"?"#7b4dff":COLORS[i%4];
+    c.beginPath(); c.moveTo(400,400); c.arc(400,400,395,from,from+a); c.fillStyle=color; c.fill();
+    c.save(); c.translate(400,400); c.rotate(from+a/2);
+    c.fillStyle=typeof s==="string"?"#fff":"#1d1456";
+    c.font=`bold ${typeof s==="string"?30:48}px Fredoka, Trebuchet MS`;
+    c.textAlign="right"; c.textBaseline="middle"; c.fillText(typeof s==="string"?s:s+" €",375,0); c.restore();
+  });
+  c.beginPath(); c.arc(400,400,70,0,7); c.fillStyle="#1d1456"; c.fill();
+}
+
+const parse=text=>text.split("\n").filter(l=>l.trim()).map(l=>{
+  const i=l.indexOf(":");
+  return i<0?["Frase a sorpresa",l.trim()]:[l.slice(0,i).trim(),l.slice(i+1).trim()];
+}).filter(p=>clean(p[1]));
+
+
+let seen=[];
+try{seen=JSON.parse(localStorage.getItem("frasiUscite"))||[];}catch(e){}
+
+function draw(){
+  const kids=$("kids").checked;
+  let all=parse(bank);
+  if(kids){
+    all=all.filter(p=>p[0].startsWith("Bimbi"));
+    if(!all.length)all=parse(BANK_KIDS);
+  }
+  let free=all.filter(p=>!seen.includes(clean(p[1])));
+  if(!free.length){const done=all.map(p=>clean(p[1]));seen=seen.filter(x=>!done.includes(x));free=all;}
+  const pick1=a=>a[Math.floor(Math.random()*a.length)];
+  const theme=pick1([...new Set(free.map(p=>p[0]))]);
+  phrase=pick1(free.filter(p=>p[0]===theme));
+  seen.push(clean(phrase[1]));
+  try{localStorage.setItem("frasiUscite",JSON.stringify(seen));}catch(e){}
+  used=new Set(); players.forEach(p=>p.round=0);
+  $("cat").textContent="Tema: "+phrase[0];
+  setPhase("spin",`Tocca a ${players[turn].name}: gira, compra una vocale o risolvi.`);
+}
+
+function render(){
+  $("board").replaceChildren(...phrase[1].split(/\s+/).map(word=>{
+    const w=document.createElement("div"); w.className="word";
+    [...word].forEach(ch=>{
+      const d=document.createElement("div"), n=norm(ch), letter=/[A-Z]/.test(n);
+      d.className="cell"+(letter?"":" punct");
+      d.textContent=!letter||used.has(n)||phase==="done"?ch.toUpperCase():"";
+      w.append(d);
+    });
+    return w;
+  }));
+  $("players").replaceChildren(...players.map((p,i)=>{
+    const d=document.createElement("div"); d.className="pl"+(i===turn?" on":"");
+    const n=document.createElement("div"); n.textContent=p.name;
+    const b=document.createElement("b"); b.textContent=p.round+" €";
+    const t=document.createElement("small"); t.textContent="Totale "+p.total+" €";
+    d.append(n,b,t); return d;
+  }));
+  $("round").textContent=`Manche ${round} di ${total}`;
+  $("spin").disabled=phase!=="spin";
+  $("buy").disabled=phase!=="spin"||players[turn].round<250;
+  $("solve").disabled=phase!=="spin"&&phase!=="cons";
+  $("skip").classList.toggle("hide",phase==="done");
+  $("next").classList.toggle("hide",phase!=="done");
+  [...$("keys").children].forEach(k=>{
+    const l=k.textContent, v=VOWELS.includes(l);
+    k.disabled=used.has(l)||!(v?phase==="vowel":phase==="cons");
+  });
+}
+
+function setPhase(p,text){ phase=p; if(text)$("msg").textContent=text; render(); }
+function pass(why){
+  turn=(turn+1)%players.length; beep(160,.35);
+  setPhase("spin",`${why} Tocca a ${players[turn].name}.`);
+}
+
+function spin(){
+  if(phase!=="spin")return;
+  setPhase("spinning","La ruota gira…");
+  const i=Math.floor(Math.random()*SLICES.length), a=360/SLICES.length;
+  const target=360-(i+.15+Math.random()*.7)*a;
+  angle+=1800+((target-angle%360)+360)%360;
+  $("wheel").style.transform=`rotate(${angle}deg)`;
+  setTimeout(()=>{
+    value=SLICES[i];
+    if(value==="PASSA")pass("Passa!");
+    else if(value==="PERDI TUTTO"){players[turn].round=0;pass("Perdi tutti i soldi della manche!");}
+    else{beep(660);setPhase("cons",`${value} € a lettera: ${players[turn].name}, scegli una consonante.`);}
+  },4200);
+}
+
+function pick(l){
+  const vowel=VOWELS.includes(l);
+  if(used.has(l)||phase!==(vowel?"vowel":"cons"))return;
+  used.add(l);
+  const count=[...norm(phrase[1])].filter(c=>c===l).length;
+  if(!count)return pass(`Nessuna ${l}.`);
+  if(!vowel)players[turn].round+=value*count;
+  beep(880,.25);
+  setPhase("spin",`${l}: ce ${count===1?"n’è una":"ne sono "+count}. Continua ${players[turn].name}.`);
+}
+
+function win(){
+  const p=players[turn];
+  p.total+=Math.max(p.round,500);
+  [523,659,784].forEach((f,i)=>setTimeout(()=>beep(f,.25),i*180));
+  let text=`Esatto! ${p.name} vince la manche.`;
+  if(round===total){
+    const best=Math.max(...players.map(x=>x.total));
+    text=`Partita finita! Vince ${players.filter(x=>x.total===best).map(x=>x.name).join(" e ")} con ${best} €.`;
+  }
+  $("next").textContent=round===total?"Nuova partita":"Prossima manche";
+  setPhase("done",text);
+}
+
+$("start").onclick=()=>{
+  players=[...document.querySelectorAll(".name")].map(i=>i.value.trim()).filter(Boolean).map(name=>({name,total:0,round:0}));
+  if(players.length<2){alert("Servono almeno 2 giocatori.");return;}
+  total=Math.max(1,Math.floor(+$("rounds").value)||5);
+ 
+  turn=0; round=1;
+  $("setup").classList.add("hide"); $("game").classList.remove("hide");
+  draw();
+};
+$("spin").onclick=spin;
+$("buy").onclick=()=>{players[turn].round-=250;setPhase("vowel","Scegli una vocale.");};
+$("skip").onclick=()=>{if(phase!=="spinning"){$("solvebox").classList.add("hide");draw();}};
+$("solve").onclick=()=>{$("solvebox").classList.remove("hide");$("guess").value="";$("guess").focus();$("msg").textContent="Dite la soluzione (Esc per annullare).";};
+$("guess").onkeydown=e=>{
+  if(e.key!=="Enter"&&e.key!=="Escape")return;
+  $("solvebox").classList.add("hide"); $("guess").blur();
+  if(e.key==="Escape")return;
+  clean($("guess").value)===clean(phrase[1])?win():pass("Soluzione sbagliata.");
+};
+$("next").onclick=()=>{
+  if(round===total){$("game").classList.add("hide");$("setup").classList.remove("hide");return;}
+  round++; turn=(round-1)%players.length; draw();
+};
+$("full").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
+[...ABC].forEach(l=>{
+  const b=document.createElement("button"); b.textContent=l;
+  if(VOWELS.includes(l))b.className="v";
+  b.onclick=()=>pick(l); $("keys").append(b);
+});
+document.addEventListener("keydown",e=>{
+  if($("game").classList.contains("hide")||/INPUT|TEXTAREA/.test(e.target.tagName)||e.ctrlKey||e.metaKey||!$("solvebox").classList.contains("hide"))return;
+  if(e.code==="Space"){e.preventDefault();spin();}
+  else if(/^[a-z]$/i.test(e.key))pick(e.key.toUpperCase());
+});
+let bank=BANK;
+fetch("frasi.txt",{cache:"no-store"})
+  .then(r=>r.ok?r.text():"")
+  .then(t=>{if(parse(t).length)bank=t;})
+  .catch(()=>{});
+drawWheel();
+document.fonts?.ready.then(drawWheel);
+document.fonts?.load("bold 40px Fredoka").then(drawWheel);
+</script>
+</body>
+</html>
