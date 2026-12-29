@@ -51,13 +51,12 @@ main{display:grid;grid-template-columns:auto 1fr;gap:5vmin;align-items:center}
   <input class="name" value="Squadra 2" aria-label="Nome 2">
   <input class="name" placeholder="Terzo (facoltativo)" aria-label="Nome 3">
   <input class="name" placeholder="Quarto (facoltativo)" aria-label="Nome 4">
-  <label>Numero di manche <input id="rounds" type="number" min="1" max="15" value="5"></label>
-  <label><input id="kids" type="checkbox" style="width:auto"> Solo frasi per bambini</label>
+  <button class="gear">Impostazioni</button>
   <button id="start">Inizia a giocare</button>
 </section>
 
 <section id="game" class="hide">
-  <header><div id="cat"></div><div><span id="round"></span> <button id="music">Musica: sì</button> <button id="full">Schermo intero</button></div></header>
+  <header><div id="cat"></div><div><span id="round"></span> <b id="clock"></b> <button class="gear">Impostazioni</button> <button id="full">Schermo intero</button></div></header>
   <div id="board"></div>
   <main>
     <div id="wheelbox"><canvas id="wheel" width="800" height="800"></canvas></div>
@@ -79,6 +78,19 @@ main{display:grid;grid-template-columns:auto 1fr;gap:5vmin;align-items:center}
     </div>
   </main>
 </section>
+
+<div id="config" class="hide" style="position:fixed;inset:0;background:#1d1456f2;z-index:5;overflow:auto;padding:4vmin">
+  <div style="max-width:70vmin;margin:auto;display:grid;gap:2vmin;font-size:3vmin">
+    <h2>Impostazioni</h2>
+    <label>Tempo per rispondere <select id="time" style="font:inherit;padding:.3em"><option value="0">Senza limite</option><option value="15">15 secondi</option><option value="30" selected>30 secondi</option><option value="45">45 secondi</option><option value="60">60 secondi</option><option value="90">90 secondi</option></select></label>
+    <label>Numero di manche <input id="rounds" type="number" min="1" max="15" value="5"></label>
+    <label>Costo di una vocale (€) <input id="cost" type="number" min="0" step="50" value="250"></label>
+    <label><input id="kids" type="checkbox" style="width:auto"> Solo frasi per bambini (dalla prossima frase)</label>
+    <label><input id="sfx" type="checkbox" style="width:auto" checked> Effetti sonori</label>
+    <button id="music">Musica: sì</button>
+    <button id="close">Salva e chiudi</button>
+  </div>
+</div>
 
 <script>
 const BANK = `Cucina: spaghetti aglio olio e peperoncino
@@ -151,7 +163,8 @@ const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase();
 const clean=s=>norm(s).replace(/[^A-Z0-9]/g,"");
 let players, turn, round, total, phrase, used, phase, value, angle=0, audio;
 
-function beep(freq,dur=.12){
+function beep(freq,dur=.12,isMusic=false){
+  if(!isMusic&&!$("sfx").checked)return;
   try{
     audio=audio||new AudioContext();
     audio.resume();
@@ -171,8 +184,8 @@ function music(){
   timer=setInterval(()=>{
     if(phase!=="spinning"&&phase!=="done"){
       const f=TUNE[step%TUNE.length];
-      if(f)beep(f,.16);
-      if(step%4===0)beep(step%16<8?196:220,.3);
+      if(f)beep(f,.16,true);
+      if(step%4===0)beep(step%16<8?196:220,.3,true);
       step++;
     }
   },230);
@@ -244,7 +257,8 @@ function render(){
   }));
   $("round").textContent=`Manche ${round} di ${total}`;
   $("spin").disabled=phase!=="spin";
-  $("buy").disabled=phase!=="spin"||players[turn].round<250;
+  $("buy").textContent=`Compra vocale (${cost()} €)`;
+  $("buy").disabled=phase!=="spin"||players[turn].round<cost();
   $("solve").disabled=phase!=="spin"&&phase!=="cons";
   $("skip").classList.toggle("hide",phase==="done");
   $("next").classList.toggle("hide",phase!=="done");
@@ -254,7 +268,23 @@ function render(){
   });
 }
 
-function setPhase(p,text){ phase=p; if(text)$("msg").textContent=text; render(); }
+const cost=()=>Math.max(0,+$("cost").value||0);
+let clock, left=0, extended=false;
+function showClock(){$("clock").textContent=left>0?`Tempo: ${left} s`:"";}
+function runClock(){
+  clearInterval(clock); showClock();
+  if(left<=0)return;
+  clock=setInterval(()=>{
+    left--; showClock();
+    if(left<=5&&left>0)beep(1000,.08);
+    if(left<=0){clearInterval(clock);closeSolve();pass("Tempo scaduto!");}
+  },1000);
+}
+function startClock(){
+  left=["spin","cons","vowel"].includes(phase)?+$("time").value:0;
+  runClock();
+}
+function setPhase(p,text){ phase=p; extended=false; if(text)$("msg").textContent=text; render(); startClock(); }
 function pass(why){
   turn=(turn+1)%players.length; beep(160,.35);
   setPhase("spin",`${why} Tocca a ${players[turn].name}.`);
@@ -311,9 +341,9 @@ $("start").onclick=()=>{
   beep(523,.1); music();
 };
 $("spin").onclick=spin;
-$("buy").onclick=()=>{players[turn].round-=250;setPhase("vowel","Scegli una vocale.");};
+$("buy").onclick=()=>{players[turn].round-=cost();setPhase("vowel","Scegli una vocale.");};
 $("skip").onclick=()=>{if(phase!=="spinning"){$("solvebox").classList.add("hide");draw();}};
-$("solve").onclick=()=>{$("solvebox").classList.remove("hide");$("guess").value="";$("guess").focus();$("msg").textContent="Dite la soluzione e premete Conferma.";};
+$("solve").onclick=()=>{if(!extended){extended=true;startClock();}$("solvebox").classList.remove("hide");$("guess").value="";$("guess").focus();$("msg").textContent="Dite la soluzione e premete Conferma.";};
 function closeSolve(){$("solvebox").classList.add("hide");$("guess").blur();}
 $("solvebox").onsubmit=e=>{
   e.preventDefault();
@@ -329,6 +359,23 @@ $("next").onclick=()=>{
   round++; turn=(round-1)%players.length; draw();
 };
 $("music").onclick=e=>{musicOn=!musicOn;e.target.textContent="Musica: "+(musicOn?"sì":"no");e.target.blur();music();};
+const FIELDS=["time","rounds","cost","kids","sfx"];
+try{
+  const saved=JSON.parse(localStorage.getItem("impostazioni"))||{};
+  FIELDS.forEach(id=>{if(id in saved)$(id)[$(id).type==="checkbox"?"checked":"value"]=saved[id];});
+}catch(e){}
+document.querySelectorAll(".gear").forEach(b=>b.onclick=()=>{clearInterval(clock);$("config").classList.remove("hide");b.blur();});
+$("close").onclick=()=>{
+  $("config").classList.add("hide");
+  try{localStorage.setItem("impostazioni",JSON.stringify(Object.fromEntries(FIELDS.map(id=>[id,$(id)[$(id).type==="checkbox"?"checked":"value"]]))));}catch(e){}
+  if(!$("game").classList.contains("hide")){
+    total=Math.max(round,Math.floor(+$("rounds").value)||5);
+    render();
+    if(+$("time").value===0)left=0; else if(left<=0&&phase!=="done"&&phase!=="spinning")left=+$("time").value;
+    left=Math.min(left,+$("time").value);
+    runClock();
+  }
+};
 $("full").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
 [...ABC].forEach(l=>{
   const b=document.createElement("button"); b.textContent=l;
@@ -336,7 +383,7 @@ $("full").onclick=()=>document.fullscreenElement?document.exitFullscreen():docum
   b.onclick=()=>pick(l); $("keys").append(b);
 });
 document.addEventListener("keydown",e=>{
-  if($("game").classList.contains("hide")||/INPUT|TEXTAREA/.test(e.target.tagName)||e.ctrlKey||e.metaKey||!$("solvebox").classList.contains("hide"))return;
+  if($("game").classList.contains("hide")||!$("config").classList.contains("hide")||/INPUT|TEXTAREA/.test(e.target.tagName)||e.ctrlKey||e.metaKey||!$("solvebox").classList.contains("hide"))return;
   if(e.code==="Space"){e.preventDefault();spin();}
   else if(/^[a-z]$/i.test(e.key))pick(e.key.toUpperCase());
 });
