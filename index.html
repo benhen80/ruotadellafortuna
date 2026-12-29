@@ -92,6 +92,8 @@ main{display:grid;grid-template-columns:auto 1fr;gap:5vmin;align-items:center}
   </div>
 </div>
 
+<canvas id="fx" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4"></canvas>
+
 <script>
 const BANK = `Cucina: spaghetti aglio olio e peperoncino
 Cucina: parmigiana di melanzane
@@ -317,7 +319,41 @@ function pick(l){
   setPhase("spin",`${l}: ce ${count===1?"n’è una":"ne sono "+count}. Continua ${players[turn].name}.`);
 }
 
+let fxFrame;
+function stopFireworks(){
+  cancelAnimationFrame(fxFrame);
+  $("fx").getContext("2d").clearRect(0,0,$("fx").width,$("fx").height);
+}
+function fireworks(){
+  stopFireworks();
+  const cv=$("fx"), c=cv.getContext("2d");
+  const W=cv.width=innerWidth, H=cv.height=innerHeight, size=Math.min(W,H)/100;
+  const colors=["#ffd21f","#ff3d7f","#22c7e8","#ffffff","#7dff6b"];
+  let parts=[], start=performance.now(), last=start, next=start;
+  (function frame(now){
+    const dt=Math.min((now-last)/16.7,3); last=now;
+    if(now>=next&&now-start<5000){
+      const x=W*(.15+Math.random()*.7), y=H*(.1+Math.random()*.45), color=colors[Math.floor(Math.random()*colors.length)];
+      for(let i=0;i<50;i++){
+        const a=Math.random()*7, v=size*(.2+Math.random()*.7);
+        parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:1,color});
+      }
+      next=now+450;
+    }
+    c.clearRect(0,0,W,H);
+    parts=parts.filter(p=>p.life>0);
+    parts.forEach(p=>{
+      p.x+=p.vx*dt; p.y+=p.vy*dt; p.vy+=size*.012*dt; p.life-=.012*dt;
+      c.globalAlpha=Math.max(p.life,0); c.fillStyle=p.color;
+      c.beginPath(); c.arc(p.x,p.y,size*.6,0,7); c.fill();
+    });
+    c.globalAlpha=1;
+    if(parts.length||now-start<5000)fxFrame=requestAnimationFrame(frame);
+  })(start);
+}
+
 function win(){
+  fireworks();
   const p=players[turn];
   p.total+=Math.max(p.round,500);
   [523,659,784].forEach((f,i)=>setTimeout(()=>beep(f,.25),i*180));
@@ -355,6 +391,7 @@ $("solvebox").onsubmit=e=>{
 $("cancel").onclick=()=>{closeSolve();$("msg").textContent=`Tocca ancora a ${players[turn].name}.`;};
 $("guess").onkeydown=e=>{if(e.key==="Escape")$("cancel").click();};
 $("next").onclick=()=>{
+  stopFireworks();
   if(round===total){$("game").classList.add("hide");$("setup").classList.remove("hide");clearInterval(timer);return;}
   round++; turn=(round-1)%players.length; draw();
 };
