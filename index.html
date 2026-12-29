@@ -57,7 +57,7 @@ main{display:grid;grid-template-columns:auto 1fr;gap:5vmin;align-items:center}
 </section>
 
 <section id="game" class="hide">
-  <header><div id="cat"></div><div><span id="round"></span> <button id="full">Schermo intero</button></div></header>
+  <header><div id="cat"></div><div><span id="round"></span> <button id="music">Musica: sì</button> <button id="full">Schermo intero</button></div></header>
   <div id="board"></div>
   <main>
     <div id="wheelbox"><canvas id="wheel" width="800" height="800"></canvas></div>
@@ -153,11 +153,32 @@ let players, turn, round, total, phrase, used, phase, value, angle=0, audio;
 function beep(freq,dur=.12){
   try{
     audio=audio||new AudioContext();
+    audio.resume();
     const o=audio.createOscillator(), g=audio.createGain();
     o.frequency.value=freq; g.gain.value=.08;
     o.connect(g); g.connect(audio.destination);
     o.start(); o.stop(audio.currentTime+dur);
   }catch(e){}
+}
+
+// Musichetta originale, generata dal browser
+const TUNE=[392,0,494,587,659,0,587,494,440,0,523,659,587,494,392,0];
+let musicOn=true, step=0, timer;
+function music(){
+  clearInterval(timer);
+  if(!musicOn)return;
+  timer=setInterval(()=>{
+    if(phase!=="spinning"&&phase!=="done"){
+      const f=TUNE[step%TUNE.length];
+      if(f)beep(f,.16);
+      if(step%4===0)beep(step%16<8?196:220,.3);
+      step++;
+    }
+  },230);
+}
+function ticks(){
+  let t=0, gap=70;
+  while(t<3900){setTimeout(()=>beep(1200,.025),t);t+=gap;gap*=1.08;}
 }
 
 function drawWheel(){
@@ -241,6 +262,7 @@ function pass(why){
 function spin(){
   if(phase!=="spin")return;
   setPhase("spinning","La ruota gira…");
+  ticks();
   const i=Math.floor(Math.random()*SLICES.length), a=360/SLICES.length;
   const target=360-(i+.15+Math.random()*.7)*a;
   angle+=1800+((target-angle%360)+360)%360;
@@ -285,6 +307,7 @@ $("start").onclick=()=>{
   turn=0; round=1;
   $("setup").classList.add("hide"); $("game").classList.remove("hide");
   draw();
+  beep(523,.1); music();
 };
 $("spin").onclick=spin;
 $("buy").onclick=()=>{players[turn].round-=250;setPhase("vowel","Scegli una vocale.");};
@@ -297,9 +320,10 @@ $("guess").onkeydown=e=>{
   clean($("guess").value)===clean(phrase[1])?win():pass("Soluzione sbagliata.");
 };
 $("next").onclick=()=>{
-  if(round===total){$("game").classList.add("hide");$("setup").classList.remove("hide");return;}
+  if(round===total){$("game").classList.add("hide");$("setup").classList.remove("hide");clearInterval(timer);return;}
   round++; turn=(round-1)%players.length; draw();
 };
+$("music").onclick=e=>{musicOn=!musicOn;e.target.textContent="Musica: "+(musicOn?"sì":"no");e.target.blur();music();};
 $("full").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
 [...ABC].forEach(l=>{
   const b=document.createElement("button"); b.textContent=l;
