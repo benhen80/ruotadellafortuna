@@ -71,9 +71,10 @@ main{display:grid;grid-template-columns:auto 1fr;gap:5vmin;align-items:center}
         <button id="skip">Cambia frase</button>
         <button id="next" class="hide">Prossima manche</button>
       </div>
-      <div id="solvebox" class="hide">
-        <input id="guess" placeholder="Scrivete la frase e premete Invio" autocomplete="off">
-      </div>
+      <form id="solvebox" class="hide" style="margin-bottom:2vmin">
+        <input id="guess" placeholder="Scrivete la frase" autocomplete="off" enterkeyhint="done">
+        <div style="display:flex;gap:1.5vmin;margin-top:1.5vmin"><button type="submit">Conferma</button><button type="button" id="cancel">Annulla</button></div>
+      </form>
       <div id="keys"></div>
     </div>
   </main>
@@ -312,13 +313,17 @@ $("start").onclick=()=>{
 $("spin").onclick=spin;
 $("buy").onclick=()=>{players[turn].round-=250;setPhase("vowel","Scegli una vocale.");};
 $("skip").onclick=()=>{if(phase!=="spinning"){$("solvebox").classList.add("hide");draw();}};
-$("solve").onclick=()=>{$("solvebox").classList.remove("hide");$("guess").value="";$("guess").focus();$("msg").textContent="Dite la soluzione (Esc per annullare).";};
-$("guess").onkeydown=e=>{
-  if(e.key!=="Enter"&&e.key!=="Escape")return;
-  $("solvebox").classList.add("hide"); $("guess").blur();
-  if(e.key==="Escape")return;
-  clean($("guess").value)===clean(phrase[1])?win():pass("Soluzione sbagliata.");
+$("solve").onclick=()=>{$("solvebox").classList.remove("hide");$("guess").value="";$("guess").focus();$("msg").textContent="Dite la soluzione e premete Conferma.";};
+function closeSolve(){$("solvebox").classList.add("hide");$("guess").blur();}
+$("solvebox").onsubmit=e=>{
+  e.preventDefault();
+  if(!clean($("guess").value)){$("msg").textContent="Scrivete la frase, poi premete Conferma.";return;}
+  const right=clean($("guess").value)===clean(phrase[1]);
+  closeSolve();
+  right?win():pass("Soluzione sbagliata.");
 };
+$("cancel").onclick=()=>{closeSolve();$("msg").textContent=`Tocca ancora a ${players[turn].name}.`;};
+$("guess").onkeydown=e=>{if(e.key==="Escape")$("cancel").click();};
 $("next").onclick=()=>{
   if(round===total){$("game").classList.add("hide");$("setup").classList.remove("hide");clearInterval(timer);return;}
   round++; turn=(round-1)%players.length; draw();
